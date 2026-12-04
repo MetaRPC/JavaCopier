@@ -59,6 +59,7 @@ nav:
       - API reference: reference.md
       - cTrader and TradeLocker: providers.md
       - Position sizing: sizing.md
+      - Offline Java volume audit: volume-audit.md
       - Trade logs: logs.md
   - Operate:
       - Troubleshooting: troubleshooting.md
