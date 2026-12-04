@@ -43,6 +43,10 @@ These tools do not place trades or connect your accounts. MetaRPC provides devel
 
 ## Demo workflow and troubleshooting
 
+**[Run the offline Java volume audit](docs/volume-audit.md)** to compare decimal
+lot sizes and flag step/limit conflicts without rounding, credentials or trades:
+`java examples/VolumeAudit.java`. It is a worksheet, not a broker emulator.
+
 Start with the read-only example above, then use disposable demo accounts for a copying test. The [lifecycle recipes](https://metarpc.github.io/JavaCopier/recipes/) show the SDK workflow; [position sizing](https://metarpc.github.io/JavaCopier/sizing/) explains the settings, and [troubleshooting](https://metarpc.github.io/JavaCopier/troubleshooting/) covers rejected trades and uncertain outcomes.
 
 - [Watch the recorded copier troubleshooting walkthrough](https://mrpc.pro/tutorials/console/copier-troubleshooting?utm_source=github&utm_medium=referral&utm_campaign=sdk_guides_nov12&utm_content=javacopier) — a real demo rejection, corrected volume, and verified opening/closing. This video uses the control panel; use this SDK's recipes for code.

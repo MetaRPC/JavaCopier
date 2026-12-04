@@ -22,6 +22,8 @@ jobs:
       - run: javac -cp target/classes -d target/examples examples/ListCopiers.java
       - run: javac -cp target/classes -d target/examples examples/QuickStart.java
       - run: javac -cp target/classes -d target/examples examples/LiveAdapter.java
+      - run: javac --release 11 -d target/examples examples/VolumeAudit.java
+      - run: java -cp target/examples VolumeAudit --self-test
 
   docs:
     runs-on: ubuntu-latest
