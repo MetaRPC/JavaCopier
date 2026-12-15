@@ -4,6 +4,15 @@ Authenticate, configure a master–follower relationship, inspect its state, pau
 
 **[Documentation](https://metarpc.github.io/JavaCopier/) · [Quickstart](https://metarpc.github.io/JavaCopier/quickstart/) · [Authentication](https://metarpc.github.io/JavaCopier/authentication/) · [API reference](https://metarpc.github.io/JavaCopier/reference/)**
 
+**Check access before copying.** [List your copiers with Java](https://mrpc.pro/sdks/java?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_en#copier) using a server-side API key. An empty list can be valid. This example does not start copying or submit orders.
+
+<details>
+<summary>Read-only guide in 16 languages</summary>
+
+[English](https://mrpc.pro/sdks/java?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_en#copier) · [Русский](https://mrpc.pro/sdks/java?lang=ru&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_ru#copier) · [中文](https://mrpc.pro/sdks/java?lang=zh&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_zh#copier) · [日本語](https://mrpc.pro/sdks/java?lang=ja&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_ja#copier) · [한국어](https://mrpc.pro/sdks/java?lang=ko&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_ko#copier) · [Español](https://mrpc.pro/sdks/java?lang=es&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_es#copier) · [हिन्दी](https://mrpc.pro/sdks/java?lang=hi&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_hi#copier) · [Français](https://mrpc.pro/sdks/java?lang=fr&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_fr#copier) · [العربية](https://mrpc.pro/sdks/java?lang=ar&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_ar#copier) · [Português](https://mrpc.pro/sdks/java?lang=pt&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_pt#copier) · [ไทย](https://mrpc.pro/sdks/java?lang=th&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_th#copier) · [বাংলা](https://mrpc.pro/sdks/java?lang=bn&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_bn#copier) · [اردو](https://mrpc.pro/sdks/java?lang=ur&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_ur#copier) · [Tiếng Việt](https://mrpc.pro/sdks/java?lang=vi&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_vi#copier) · [Türkçe](https://mrpc.pro/sdks/java?lang=tr&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_tr#copier) · [Bahasa Indonesia](https://mrpc.pro/sdks/java?lang=id&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=javacopier_id#copier)
+
+</details>
+
 ## Install from source
 
 Requires JDK 11+ and Maven 3.8+.
